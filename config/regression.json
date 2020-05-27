@@ -1,0 +1,11 @@
+{
+  "name": "houses-linear",
+  "data": "data/sample/houses.csv",
+  "target": "price",
+  "drop": ["id"],
+  "task": "regression",
+  "preprocessing": { "numericImpute": "median", "scale": "standard" },
+  "split": { "testSize": 0.2, "seed": 42 },
+  "model": { "name": "linear", "params": { "l2": 0.001 } },
+  "crossValidation": { "folds": 5 }
+}

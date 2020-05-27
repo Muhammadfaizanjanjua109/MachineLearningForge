@@ -1,0 +1,11 @@
+{
+  "name": "churn-logistic",
+  "data": "data/sample/churn.csv",
+  "target": "churned",
+  "drop": ["id"],
+  "task": "classification",
+  "preprocessing": { "numericImpute": "median", "scale": "standard" },
+  "split": { "testSize": 0.2, "seed": 42, "stratify": true },
+  "model": { "name": "logistic", "params": { "learningRate": 0.1, "epochs": 500 } },
+  "crossValidation": { "folds": 5 }
+}

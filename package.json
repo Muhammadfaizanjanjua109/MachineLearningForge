@@ -1,0 +1,20 @@
+{
+  "name": "classical-ml-js",
+  "version": "1.0.0",
+  "description": "A reusable, dependency-free classical machine learning toolkit in JavaScript (load data from any path -> EDA -> preprocess -> train -> evaluate -> save -> predict).",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "sample-data": "node scripts/generate-sample-data.js",
+    "train": "node cli/train.js",
+    "predict": "node cli/predict.js",
+    "eda": "node cli/eda.js",
+    "test": "node --test tests/*.test.js",
+    "demo:classification": "node cli/train.js --config config/classification.json",
+    "demo:regression": "node cli/train.js --config config/regression.json"
+  },
+  "license": "MIT"
+}
